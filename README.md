@@ -17,7 +17,7 @@ Unauthorized copying, modification, distribution, or use of this software is str
 - Repo authority: this repository owns organization-level GitHub profile,
   shared issue templates, repository settings configuration, and shared workflow
   examples.
-- Platform authority: `~/dev/projects/iac` owns environment, cluster,
+- Platform authority: `sociail/iac` owns environment, cluster,
   deployment, and release-train policy.
 - Normal branch: keep local work on `dev` tracking `origin/dev`.
 - Fast validation: run `git diff --check -- <changed-paths>` and validate
