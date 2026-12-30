@@ -11,4 +11,4 @@ Fast context:
 - use `git diff --check -- <changed-paths>` for docs/template/workflow hygiene
 - do not add tokens, private keys, or machine-local paths to settings or
   workflows
-- keep deployment and environment authority in `~/dev/projects/iac`
+- keep deployment and environment authority in `sociail/iac`

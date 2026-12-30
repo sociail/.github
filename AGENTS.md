@@ -4,10 +4,10 @@
 
 - This repo owns Sociail organization-level GitHub profile content, shared issue
   templates, repository-settings configuration, and shared workflow examples.
-- `~/dev/projects/iac` owns platform, environment, deployment, cluster, and
+- `sociail/iac` owns platform, environment, deployment, cluster, and
   release-train authority.
 - Component-repo operating policy is defined in
-  `~/dev/projects/iac/docs/sociail/platform/cicd/component-repo-operating-contract.md`.
+  `sociail/iac/docs/sociail/platform/cicd/component-repo-operating-contract.md`.
 - Treat this as organization metadata and GitHub configuration, not an
   application or service repo.
 
